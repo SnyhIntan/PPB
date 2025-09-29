@@ -1,4 +1,4 @@
-# Posttest2
+# Posttest2 - Wireframe
 
 #### Tampilan Dashboard
 <img width="1919" height="908" alt="Screenshot 2025-09-29 012626" src="https://github.com/user-attachments/assets/af35cd71-3ff4-4cd8-9d1a-8e063860b1ea" />
